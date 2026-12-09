@@ -1,0 +1,14 @@
+# Exposes the app to the internet through an AWS Network Load Balancer
+apiVersion: v1
+kind: Service
+metadata:
+  name: trendstore-svc
+  annotations:
+    service.beta.kubernetes.io/aws-load-balancer-type: nlb
+spec:
+  type: LoadBalancer
+  selector:
+    app: trendstore
+  ports:
+    - port: 80
+      targetPort: 3000

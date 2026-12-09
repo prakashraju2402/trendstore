@@ -1,0 +1,8 @@
+.git
+.gitignore
+README.md
+*.pem
+terraform
+k8s
+Jenkinsfile
+screenshots
